@@ -1,0 +1,892 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/newfuelbackg"
+    android:orientation="vertical"
+    tools:context="com.ghs.fueltopup.Activities.TransactionActivity">
+
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_gravity="center"/>
+
+
+
+    <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:gravity="end"
+        android:textColor="#1d5e64"
+        android:textSize="18sp"
+        tools:text="Version: 1.0"
+        android:layout_marginRight="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="false">
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/ll_tlist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/fueltop"
+            android:orientation="vertical"
+            android:padding="@dimen/_0sdp"
+            android:weightSum="3">
+
+            <LinearLayout
+                android:id="@+id/ll_trans_details"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/_3sdp"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/rouded_vehicle"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/tv_last"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="@dimen/_4sdp"
+                        android:text="@string/fuel_topup_details"
+                        android:textColor="#25282b"
+                        android:textSize="@dimen/_14sdp"
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:orientation="horizontal">
+
+
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center"
+                    android:text="@string/transaction_id"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_ctid"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_margin="@dimen/_10ssp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:text="@string/_123456"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:visibility="visible" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:orientation="horizontal">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center"
+                    android:text="@string/vehicle_number"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_vid"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_margin="@dimen/_10ssp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:text="@string/ts09ua6089"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:visibility="visible" />
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:orientation="horizontal">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center"
+                    android:text="@string/kms_travelled"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_gps"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_margin="@dimen/_10ssp"
+                    android:gravity="center"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:text="@string/_50000_kms"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:visibility="visible" />
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:orientation="horizontal">
+
+                <TextView
+
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center"
+                    android:text="@string/eligible_amount"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_eamount"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_margin="@dimen/_10ssp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:text="@string/_2000_rs"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:visibility="visible" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_3sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center"
+                    android:text="@string/previous_odo_meter"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tv_podo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_margin="@dimen/_10ssp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/lato_bold"
+                    android:gravity="center"
+                    android:text="@string/_123456"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp"
+                    android:visibility="visible" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_10sdp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/pre_clustermeter"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/cluster"/>
+
+                <TextView
+                    android:id="@+id/imageName1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/pre_cluster_meter"
+                    android:gravity="center"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"/>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:weightSum="2">
+
+                <!-- Add remove button for pre_clustermeter -->
+                <ImageView
+                    android:id="@+id/remove_pre_clustermeter"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:src="@drawable/ic_remove"
+                    android:visibility="gone" />
+
+                    <ImageView
+                        android:id="@+id/img_s_pre"
+                        android:layout_width="@dimen/_50sdp"
+                        android:layout_height="@dimen/_50sdp"
+                        android:src="@drawable/success"
+                        android:visibility="gone" />
+                    <ImageView
+                        android:id="@+id/img_f_pre"
+                        android:layout_width="@dimen/_50sdp"
+                        android:layout_height="@dimen/_50sdp"
+                        android:src="@drawable/failed"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center_horizontal">
+
+                <ImageView
+                    android:id="@+id/nozzle_slip"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:background="@drawable/rouded_fuel"
+                    android:src="@drawable/fnozile"/>
+
+                <TextView
+                    android:id="@+id/imageName3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Bill Slip Capture"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black"/>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:weightSum="2">
+
+                <ImageView
+                    android:id="@+id/remove_nozzle_slip"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:src="@drawable/captcha"
+                    android:visibility="gone" />
+
+                <!-- Add remove button for nozzle_slip -->
+                <ImageView
+                    android:id="@+id/img_snozzle"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/success"
+                    android:visibility="gone" />
+                <ImageView
+                    android:id="@+id/img_fnozzle"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/failed"
+                    android:visibility="gone" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:id="@+id/ll_petrocardstatus"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@drawable/rouded_fuel1"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+
+            <!-- Left Side TextViews -->
+            <LinearLayout
+                android:id="@+id/ll_petrocard"
+                android:layout_width="250dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+
+
+                <TextView
+                    android:id="@+id/tv_petrostatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:gravity="center"
+                    android:text="@string/petrocard_credited_with_amount"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_15sdp" />
+
+                <TextView
+                    android:id="@+id/tv_efl"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_80sdp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="00.00"
+                    android:maxLength="8"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/_30sdp"
+                    android:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/tv_ptime"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="00-00-0000 00:00:00"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_15sdp"
+                    android:visibility="visible" />
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_refresh"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_25sdp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/rouded_border3"
+                android:text="@string/refresh"
+                android:textColor="@color/white_color"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal">
+
+
+            <TextView
+                android:id="@+id/tv_tankfullchk"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_20sdp"
+                android:gravity="start"
+                android:text="Confirm tankful status to credit the eligible amount into petro-card"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+
+
+
+
+
+        <LinearLayout
+            android:id="@+id/ll_tankstatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:visibility="visible"
+            android:weightSum="2">
+
+
+                <RadioButton
+                    android:id="@+id/rd_tybutton"
+                    android:layout_width="wrap_content"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:layout_height="wrap_content"
+                    android:checked="false"
+                    android:fontFamily="@font/lato_regular"
+                    android:gravity="center_vertical"
+                    android:text="Yes"
+                    android:textColor="@color/blue_color"
+                    android:textSize="@dimen/_12ssp"
+                    android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rd_tnbutton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="false"
+                android:fontFamily="@font/lato_regular"
+                android:layout_margin="@dimen/_5sdp"
+                android:gravity="center"
+                android:text="No"
+                android:textColor="@color/blue_color"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+
+
+                <Spinner
+                    android:id="@+id/ssp_reason"
+                    android:layout_width="@dimen/_180sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:gravity="center"
+                    android:background="@drawable/round_border8"
+                    android:fontFamily="@font/lato_regular"
+                    android:maxLength="8"
+                    android:hint="Select Reason"
+                    android:padding="@dimen/_8sdp"
+                    android:textStyle="bold"
+                    android:singleLine="true"
+                    android:textSize="@dimen/_10ssp"
+                    android:visibility="gone"/>
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btn_confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="20dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:text="Confirm"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:visibility="gone"/>
+
+            <Button
+                android:id="@+id/btn_nconfirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="20dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/vborder"
+                android:fontFamily="@font/lato_bold"
+                android:text="Confirm"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:visibility="visible"/>
+
+
+
+            <ImageView
+                android:id="@+id/img_s_confirm"
+                android:layout_width="@dimen/_50sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:src="@drawable/success"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/img_f_confirm"
+                android:layout_width="@dimen/_50sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:src="@drawable/failed"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_marginBottom="@dimen/_10sdp">
+
+            <TextView
+                android:id="@+id/imageName2"
+                android:layout_width="wrap_content"
+                android:layout_height="77dp"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:gravity="center"
+                android:text="Post cluster meter"
+                android:textColor="@android:color/black"
+                android:textStyle="bold" />
+
+
+
+            <ImageView
+                android:id="@+id/post_clustermeter"
+                android:layout_marginStart="@dimen/_20sdp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/cluster"/>
+
+
+                <!-- Add remove button for post_clustermeter -->
+                <ImageView
+                    android:id="@+id/remove_post_clustermeter"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:src="@drawable/captcha"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/img_s_post"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:src="@drawable/success"
+                    android:visibility="gone" />
+                <ImageView
+                    android:id="@+id/img_f_post"
+                    android:layout_width="@dimen/_50sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:src="@drawable/failed"
+                    android:visibility="gone" />
+
+
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+
+
+            <TextView
+                android:id="@+id/tv_cardswiped"
+                android:layout_width="wrap_content"
+                android:layout_height="61dp"
+                android:layout_margin="@dimen/_3sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:gravity="center_vertical"
+                android:padding="@dimen/_8sdp"
+                android:singleLine="true"
+                android:text="Card Swiped"
+                android:textColor="@color/bg_black"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rd_cybutton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:checked="false"
+                android:fontFamily="@font/lato_regular"
+                android:gravity="center_vertical"
+                android:text="Yes"
+                android:textColor="@color/blue_color"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+            <RadioButton
+                android:id="@+id/rd_cnbutton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:checked="false"
+                android:fontFamily="@font/lato_regular"
+                android:gravity="center"
+                android:text="No"
+                android:textColor="@color/blue_color"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/ssp_cardreason"
+                android:layout_width="@dimen/_180sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_margin="@dimen/_5sdp"
+                android:gravity="center"
+                android:background="@drawable/round_border8"
+                android:fontFamily="@font/lato_regular"
+                android:hint="Select Reason"
+                android:padding="@dimen/_8sdp"
+                android:checked="false"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:textSize="@dimen/_12ssp"
+                android:visibility="gone"/>
+
+
+
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:gravity="start"
+                android:padding="@dimen/_8sdp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:text="Project Odo Reading"
+                android:textColor="@color/bg_black"
+                android:textSize="@dimen/_12ssp" />
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:gravity="start"
+                android:padding="@dimen/_8sdp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:text="Actual Odo Reading"
+                android:textColor="@color/bg_black"
+                android:textSize="@dimen/_12ssp" />
+
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+
+            <EditText
+                android:id="@+id/gps_odo"
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:background="@drawable/round_border8"
+                android:fontFamily="@font/lato_regular"
+                android:maxLength="8"
+                android:inputType="number"
+                android:padding="@dimen/_8sdp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                android:textSize="@dimen/_12ssp"
+                android:focusable="false"
+                android:clickable="false"
+                android:cursorVisible="false"
+                android:longClickable="false"/>
+
+            <EditText
+                android:id="@+id/et_odo"
+                android:layout_width="145dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:background="@drawable/round_border8"
+                android:fontFamily="@font/lato_regular"
+                android:inputType="number"
+                android:hint="Enter Prasent Odo"
+                android:maxLength="8"
+                android:padding="@dimen/_8sdp"
+                android:singleLine="true"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+
+
+
+
+
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btn_submit"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:text="@string/submit"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:visibility="gone"/>
+
+
+            <Button
+                android:id="@+id/btn_cancel"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginEnd="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:text="@string/cancel"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+

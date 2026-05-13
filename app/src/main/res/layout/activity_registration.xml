@@ -1,0 +1,193 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:background="@drawable/fbackground"
+    tools:context="com.ghs.fueltopup.Activities.RegistrationActivity">
+
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="180dp"
+        android:layout_height="152dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginBottom="25dp"
+        android:src="@drawable/emri" />
+
+    <TextView
+        android:id="@+id/tv_apptitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/image"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginStart="70dp"
+        android:layout_marginEnd="70dp"
+        android:text="@string/vehicle_registration"
+        android:textColor="@color/green"
+        android:textSize="@dimen/_14ssp"
+        android:textStyle="bold"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true" />
+
+  <!--  <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_4sdp"
+        android:text="@string/version"
+        android:textColor="#00a54f"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold" />-->
+
+
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="false">
+
+    <LinearLayout
+        android:id="@+id/ll_registration"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:id="@+id/ll_number"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_40sdp"
+            android:layout_marginEnd="@dimen/_40sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/et_cnumber"
+                android:layout_width="100dp"
+                android:layout_height="50dp"
+                android:layout_margin="@dimen/_3sdp"
+                android:layout_weight="0.4"
+                android:background="@drawable/rouded_border"
+                android:hint="@string/cug_number"
+                android:layout_marginStart="@dimen/_30sdp"
+                android:inputType="number"
+                android:maxLength="12"
+                android:padding="@dimen/_11sdp"
+                android:singleLine="true"
+                android:textAllCaps="true"
+                android:textColor="@color/black"
+                android:textColorHint="@color/black"
+                android:textSize="@dimen/_16ssp"
+                android:textStyle="bold"
+                android:layout_marginLeft="@dimen/_30sdp" />
+        </LinearLayout>
+
+         <LinearLayout
+             android:id="@+id/ll_otp"
+             android:layout_width="match_parent"
+             android:layout_height="50dp"
+             android:layout_gravity="center"
+             android:layout_marginTop="@dimen/_10sdp"
+             android:layout_marginStart="@dimen/_40sdp"
+             android:layout_marginEnd="@dimen/_40sdp"
+             android:layout_marginBottom="@dimen/_10sdp"
+             android:orientation="horizontal"
+             android:visibility="gone">
+
+                            <EditText
+                                android:id="@+id/et_otp"
+                                android:layout_width="100dp"
+                                android:layout_height="50dp"
+                                android:layout_margin="@dimen/_3sdp"
+                                android:layout_weight="0.3"
+                                android:fontFamily="@font/lato_regular"
+                                android:padding="@dimen/_11sdp"
+                                android:textColorHint="@color/black"
+                                android:background="@drawable/rouded_border"
+                                android:singleLine="true"
+                                android:textAlignment="textStart"
+                                android:inputType="number"
+                                android:textStyle="bold"
+                                android:maxLength="6"
+                                android:hint="@string/otp"
+                                android:textColor="#353535"
+                                android:textSize="@dimen/_16ssp"
+                                android:gravity="start" />
+         </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_80sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:layout_marginEnd="@dimen/_80sdp"
+            android:orientation="vertical">
+
+
+            <!--  <Button
+            android:id="@+id/btn_generateotp"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_margin="6dp"
+            android:background="@drawable/rouded_border3"
+            android:fontFamily="@font/lato_bold"
+            android:text="@string/register"
+            android:textColor="@color/white_color"
+            android:textSize="14sp"
+            android:textStyle="bold" />-->
+
+
+            <Button
+                android:id="@+id/btn_submit"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_margin="6dp"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:text="SUBMIT"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone"/>
+
+
+
+            <Button
+                android:id="@+id/btn_register"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_margin="6dp"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:text="GET OTP"
+                android:textColor="@color/white_color"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+    </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout>

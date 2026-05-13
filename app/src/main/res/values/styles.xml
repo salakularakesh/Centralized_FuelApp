@@ -1,0 +1,46 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="windowActionModeOverlay">true</item>
+        <item name="colorPrimary">@color/themecolor</item>
+        <item name="colorPrimaryDark">@color/themecolor</item>
+        <item name="colorAccent">@color/pink</item>
+        <item name="colorButtonNormal">#1172bf</item>
+        <item name="colorControlHighlight">@color/pink</item>
+        <item name="android:colorButtonNormal">#1172bf</item>
+        <item name="android:colorControlHighlight">@color/pink</item>
+    </style>
+
+    <style name="MyTheme" parent="AppTheme">
+        <item name="android:dropDownListViewStyle">@style/MyListViewStyle</item>
+    </style>
+
+    <style name="MyListViewStyle" parent="@android:style/Widget.ListView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">@color/picker_default_selector_color</item>
+        <item name="android:background">@color/white_color</item>
+        <item name="android:divider">#F00</item>
+        <item name="android:dividerHeight">1px</item>
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:scrollbarSize">5dp</item>
+        <item name="android:scrollbarStyle">outsideOverlay</item>
+        <item name="android:scrollbarThumbVertical">@drawable/scrollbarc</item>
+    </style>
+    <style name="NoActionBarWhiteTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/white_color</item>
+        <item name="colorPrimaryDark">@color/lite_blue</item>
+        <item name="colorAccent">@color/blue_color</item>
+        <item name="android:fontFamily">@font/lato_regular</item>
+    </style>
+    <style name="Theme.AppCompat.Light.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+
+
+</resources>

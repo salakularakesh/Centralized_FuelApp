@@ -1,0 +1,12 @@
+<resources>
+    <string-array name="languages_array">
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Telugu</item>
+    </string-array>
+    <string-array name="languages_codes">
+        <item>en</item>
+        <item>hi</item>
+        <item>te</item>
+    </string-array>
+</resources>

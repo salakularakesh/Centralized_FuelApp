@@ -1,0 +1,189 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    android:background="@drawable/fbackground"
+    tools:context=".Activities.AttendanceActivity">
+
+
+
+    <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:gravity="end"
+        android:textColor="#1d5e64"
+        android:textSize="16sp"
+        tools:text="Version: 1.0"
+        android:layout_marginRight="16dp" />
+
+    <Spinner
+        android:id="@+id/spinner_language"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left"
+        android:entries="@array/languages_array"
+        android:textColor="@color/blue_color"
+        android:textSize="@dimen/_16ssp" />
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="180dp"
+        android:layout_height="152dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginBottom="25dp"
+        android:src="@drawable/ambu" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80sp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+
+        <TextView
+            android:id="@+id/tv_vno"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_4sdp"
+            android:textColor="#528486"
+            android:textSize="@dimen/_25sdp"
+            android:textStyle="bold"
+            android:visibility="visible" />
+
+
+        <TextView
+            android:id="@+id/tv_state"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_4sdp"
+            android:textColor="#df4042"
+            android:textSize="@dimen/_20sdp"
+            android:textStyle="bold"
+            android:visibility="visible" />
+
+
+    </LinearLayout>
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="742dp"
+        android:layout_weight="2"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_centerInParent="true"
+            android:layout_margin="@dimen/_10sdp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginStart="@dimen/_40sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_40sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="horizontal">
+                <EditText
+                    android:id="@+id/et_pgid"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:layout_weight="0.4"
+                    android:background="@drawable/rouded_border"
+                    android:hint="@string/pilot_gid"
+                    android:layout_marginStart="@dimen/_30sdp"
+                    android:inputType="number"
+                    android:maxLength="8"
+                    android:padding="@dimen/_11sdp"
+                    android:singleLine="true"
+                    android:textAllCaps="true"
+                    android:textColorHint="#464646"
+                    android:textSize="@dimen/_16ssp"
+                    android:layout_marginLeft="@dimen/_30sdp" />
+             <!--   <Button
+                    android:id="@+id/btn_in"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_weight="0.4"
+                    android:background="@drawable/button_bg"
+                    android:fontFamily="@font/lato_bold"
+                    android:text="IN"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white_color"
+                    android:textSize="@dimen/_14ssp" /> -->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginStart="@dimen/_40sdp"
+                android:layout_marginEnd="@dimen/_40sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/et_pgname"
+                    android:layout_width="100dp"
+                    android:layout_height="50dp"
+                    android:layout_margin="@dimen/_3sdp"
+                    android:layout_weight="0.3"
+                    android:fontFamily="@font/lato_regular"
+                    android:padding="@dimen/_11sdp"
+                    android:textColorHint="#353535"
+                    android:background="@drawable/rouded_border"
+                    android:singleLine="true"
+                    android:textAlignment="textStart"
+                    android:maxLength="16"
+                    android:hint="@string/pilot_name"
+                    android:textColor="#464646"
+                    android:textSize="@dimen/_16ssp"
+                    android:gravity="start" />
+
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btn_continue"
+                android:layout_width="@dimen/_200sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@drawable/rouded_border3"
+                android:fontFamily="@font/lato_bold"
+                android:layout_gravity="center"
+                android:text="@string/next"
+                android:textAllCaps="false"
+                android:textColor="@color/white_color"
+                android:textSize="@dimen/_14ssp"
+                android:visibility="visible" />
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+</LinearLayout>

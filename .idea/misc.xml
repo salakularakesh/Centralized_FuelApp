@@ -1,0 +1,188 @@
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/FuelTopup(PILOT)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.25" />
+        <entry key="..\:/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/FuelTopup(PILOT)/app/src/main/res/layout/home_toolbar.xml" value="0.409375" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(20.06.24)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.33" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(20.06.24)/app/src/main/res/layout/activity_transaction.xml" value="0.33" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(LIVE) - DELHI/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(LIVE) - DELHI/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/borderf.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/fueltop.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/rouded_border4.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/rouded_fuel1.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/rouded_vehicle.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/topup_details.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/topup_details2.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/topup_details3.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable-v24/topup_details4.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable/border.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable/fuelbutton.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable/rouded_border.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/drawable/vborder.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.25" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/RAKESH(2024APP)/FuelTopup(on going)/app/src/main/res/layout/pending_item.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(DEVELOPMENT)/app/src/main/res/drawable-v24/fueltop.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(DEVELOPMENT)/app/src/main/res/drawable-v24/rouded_fuel.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(DEVELOPMENT)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(DEVELOPMENT)/app/src/main/res/layout/activity_pending_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(DEVELOPMENT)/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE) - PROD/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE) - PROD/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)09.09.24 - Copy/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)27.08.24/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.14114583333333333" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)27.08.24/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)V1.0.9-24.09.24 - (OTP)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)V1.0.9-24.09.24 - (OTP)/app/src/main/res/layout/activity_pending_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)V1.0.9-24.09.24 - (OTP)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/FuelTopup(LIVE)V1.0.9-24.09.24 - (OTP)/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.0/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.0/app/src/main/res/drawable/vborder.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.0/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.0/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.1/app/src/main/res/layout/activity_transaction.xml" value="0.26871794871794874" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.2/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.2/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(1.1.0)/FuelTopup(LIVE)1.1.2/app/src/main/res/layout/home_toolbar.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.4/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.4/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.5/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.6 - OTP/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.7/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.7/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/FuelTopup(LIVE)1.1.7/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/LIVE Centralized Fuel/FuelTopup(LIVE)1.1.8/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/LIVE Centralized Fuel/FuelTopup(LIVE)1.1.8/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/LIVE Centralized Fuel/FuelTopup(LIVE)1.1.8/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/RAKESH(2024APP)/PROD_FUEL/Fuel_app(Centralized)/LIVE Centralized Fuel/FuelTopup(LIVE)1.1.8/app/src/main/res/layout/home_toolbar.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(LIVE)/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border5.xml" value="0.2890625" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(LIVE)/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(LIVE)/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(LIVE)/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(LIVE)/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rectangle_shape_bg.xml" value="0.2890625" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border5.xml" value="0.2846153846153846" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border6.xml" value="0.2846153846153846" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border7.xml" value="0.2846153846153846" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable-v24/round_border.xml" value="0.2846153846153846" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border2.xml" value="0.2846153846153846" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_last_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_login.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_main.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_test.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction_aproval.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/activity_view.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/spinner_textview.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/transaction_approval.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(PILOT)/app/src/main/res/layout/transactionadapter.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rectangle_shape_bg.xml" value="0.2740740740740741" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border4.xml" value="0.22685185185185186" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border6.xml" value="0.22685185185185186" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.25" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_pending_adapter.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_pending_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction_aproval.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/home_toolbar.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/2023 APP CODE/FuelTopup(UPDATED)/FuelTopup(PILOT)/app/src/main/res/layout/pending_item.xml" value="0.33" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/borderf.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/checkbox.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/fueltop.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/login_curve_bg.xml" value="0.2675" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rectangle_shape_bg.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_1.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border1.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border4.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border5.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border6.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_border7.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_fuel.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_fuel1.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_fuel2.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/rouded_vehicle.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/round_border.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/topup_details.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/topup_details1.xml" value="0.15885416666666666" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/topup_details2.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/topup_details3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/topup_details4.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable-v24/underline.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/ic_launcher_background.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/placeholder_image.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border2.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/rouded_border9.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/drawable/round_border8.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_fueltopup_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_main.xml" value="0.25" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_pending_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_topup.xml" value="0.25" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction_aproval.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/home_toolbar.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FUEL APP(2024)/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/pending_item.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/login_curve_bg.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/rectangle_shape_bg.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/rouded_border4.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/rouded_border5.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/rouded_border6.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/rouded_border7.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable-v24/round_border.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/ic_launcher_background.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/rouded_border.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/rouded_border2.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/rouded_border7.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/drawable/round_border8.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_last_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_login.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_main.xml" value="0.14270833333333333" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_transaction.xml" value="0.25" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/activity_view.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/fragment_blank.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/fragment_last_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/fragment_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/spinner_textview.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/transaction_list.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup/app/src/main/res/layout/transactionadapter.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/drawable/button_bg.xml" value="0.24537037037037038" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/drawable/rouded_border.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/drawable/rouded_border2.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/drawable/rouded_border3.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/drawable/scrollbarc.xml" value="0.2890625" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/font/font.xml" value="0.24537037037037038" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/layout/activity_login.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/layout/activity_main.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/FuelTopup2/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/LIVE PROJECTS.2024/FuelTopup(06.01.24)V8.0/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/Testing Purpose/FuelTopup(24.11.23)/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/updated-2022/FuelTopup(06.01.24)/FuelTopup(PILOT)/app/src/main/res/layout/activity_attendance.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/updated-2022/FuelTopup(06.01.24)/FuelTopup(PILOT)/app/src/main/res/layout/activity_registration.xml" value="0.27291666666666664" />
+        <entry key="..\:/workspace/updated-2022/FuelTopup(06.01.24)/FuelTopup(PILOT)/app/src/main/res/layout/activity_transaction.xml" value="0.27291666666666664" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

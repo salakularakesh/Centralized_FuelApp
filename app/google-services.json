@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436673563960",
+    "project_id": "fuel-topup",
+    "storage_bucket": "fuel-topup.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436673563960:android:6bd090fbeaca169dff85cd",
+        "android_client_info": {
+          "package_name": "com.ghs.fueltopup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9EEiu-QoI1IIIFWiRSia23R5Pdak8Z20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

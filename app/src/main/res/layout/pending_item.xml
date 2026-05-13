@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:layout_margin="@dimen/_6ssp"
+    android:background="@color/blue_color"
+    card_view:cardCornerRadius="@dimen/_6ssp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_2sdp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_margin="@dimen/_6ssp"
+                android:layout_weight="0.8"
+                android:background="@drawable/rectangle_shape_bg"
+                android:orientation="vertical"
+                android:padding="5dp">
+                <TextView
+                    android:id="@+id/tv_vno1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="4dp"
+                    android:fontFamily="@font/lato_regular"
+                    android:paddingLeft="10dp"
+                    android:text="@string/vehicle_number"
+                    android:textColor="@color/blue_color"
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tv_tid"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="4dp"
+                    android:fontFamily="@font/lato_regular"
+                    android:paddingLeft="10dp"
+                    android:text="Transaction_Id"
+                    android:textSize="@dimen/_14sdp"
+                    android:textColor="@color/black_color"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:id="@+id/tv_ttime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="4dp"
+                    android:fontFamily="@font/lato_regular"
+                    android:paddingLeft="10dp"
+                    android:textSize="@dimen/_14sdp"
+                    android:text="@string/transaction_time"
+                    android:textColor="@color/green"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
